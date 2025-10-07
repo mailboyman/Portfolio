@@ -1,0 +1,55 @@
+body.dossier {
+    font-family: 'Arial', sans-serif;
+    background-color: #f2f0eb;
+    color: #0f0f0e;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: #000;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.main-content {
+    padding: 20px;
+}
+
+.passport {
+    background: url('assets/passport-background.jpg') no-repeat center center;
+    background-size: cover;
+    padding: 40px;
+    border: 1px solid #ccc;
+}
+
+.visa-stamps {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.stamp {
+    background-color: #c8102e;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px;
+    transition: transform 0.2s;
+}
+
+.stamp:hover {
+    transform: scale(1.1);
+}
+
+.footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
